@@ -1,0 +1,12 @@
+{
+  "name": "practice-23-docker-compose-balancing",
+  "version": "1.0.0",
+  "description": "Docker Compose стек с Nginx и несколькими backend-сервисами.",
+  "private": true,
+  "scripts": {
+    "dev": "docker compose up --build",
+    "start": "docker compose up --build",
+    "stop": "docker compose down",
+    "logs": "docker compose logs -f"
+  }
+}

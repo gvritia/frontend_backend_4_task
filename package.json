@@ -1,0 +1,21 @@
+{
+  "name": "frontend_backend_4_task",
+  "version": "1.0.0",
+  "description": "Учебный репозиторий с практиками 19-23 по фронтенд и бэкенд разработке.",
+  "private": true,
+  "workspaces": [
+    "practice-19-postgresql-users-api",
+    "practice-20-mongodb-users-api",
+    "practice-21-redis-cache",
+    "practice-22-load-balancing",
+    "practice-23-docker-compose-balancing",
+    "practice-23-docker-compose-balancing/backend"
+  ],
+  "scripts": {
+    "practice19": "npm --prefix practice-19-postgresql-users-api run dev",
+    "practice20": "npm --prefix practice-20-mongodb-users-api run dev",
+    "practice21": "npm --prefix practice-21-redis-cache run dev",
+    "practice22:backend1": "npm --prefix practice-22-load-balancing run start:backend1",
+    "practice22:backend2": "npm --prefix practice-22-load-balancing run start:backend2"
+  }
+}

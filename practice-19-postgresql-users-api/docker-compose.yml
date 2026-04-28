@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: practice19-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: practice19_users
+    ports:
+      - "55432:5432"
+    volumes:
+      - practice19-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  practice19-postgres-data:

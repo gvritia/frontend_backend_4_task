@@ -1,0 +1,19 @@
+{
+  "name": "practice-22-load-balancing",
+  "version": "1.0.0",
+  "description": "Тестовая система балансировки нагрузки на Node.js, Express и Nginx.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "concurrently -k -n backend1,backend2,nginx \"npm run start:backend1\" \"npm run start:backend2\" \"npm run start:nginx\"",
+    "start:backend1": "cross-env SERVER_NAME=backend-1 PORT=3001 node src/server.js",
+    "start:backend2": "cross-env SERVER_NAME=backend-2 PORT=3002 node src/server.js",
+    "start:backend3": "cross-env SERVER_NAME=backend-3 PORT=3003 node src/server.js",
+    "start:nginx": "docker compose up",
+    "stop:nginx": "docker compose down"
+  },
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "express": "^4.21.2"
+  }
+}

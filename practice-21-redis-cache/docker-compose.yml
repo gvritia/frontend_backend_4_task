@@ -1,0 +1,11 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: practice21-redis
+    ports:
+      - "6380:6379"
+    volumes:
+      - practice21-redis-data:/data
+
+volumes:
+  practice21-redis-data:
